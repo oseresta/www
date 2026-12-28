@@ -1,0 +1,3865 @@
+[
+    {
+        "ticker": "AAPL",
+        "current_price": 345.6700134277344,
+        "timestamp": "2026-12-28 07:18:03",
+        "rsi": {
+            "current": 53.08226692974236,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 330.72384367392334,
+            "sell_price": 354.42999461044013,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -1.9808633829209725,
+            "signal": -2.3980298146879786,
+            "crossover": "Bullish"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 335.7268015588356,
+            "take_profit": 358.9276292529328,
+            "stop_loss_pct": 2.8765040306215406,
+            "take_profit_pct": 3.8353387074953873
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.9176693537476899,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Max Hold Reached (Average Hold 10 days >= 10 days)"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "NVDA",
+        "current_price": 141.8300018310547,
+        "timestamp": "2026-12-28 07:18:03",
+        "rsi": {
+            "current": 47.44193228539788,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 128.12131273966676,
+            "sell_price": 165.82367449585564,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -7.592223011980025,
+            "signal": -11.067379558379407,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 128.9546933667302,
+            "take_profit": 158.99707978348732,
+            "stop_loss_pct": 9.077986531835009,
+            "take_profit_pct": 12.103982042446665
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 6.051991021223333,
+            "local_threshold": 5.0,
+            "status": "Extreme"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "AMZN",
+        "current_price": 274.2099914550781,
+        "timestamp": "2026-12-28 07:18:04",
+        "rsi": {
+            "current": 63.69270794917454,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 242.73494075619874,
+            "sell_price": 270.5658290509134,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 3.6807089957693506,
+            "signal": 1.3626654264288178,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 263.41244338136084,
+            "take_profit": 288.6067222200345,
+            "stop_loss_pct": 3.937693158597456,
+            "take_profit_pct": 5.250257544796608
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.6251287723983086,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "META",
+        "current_price": 736.8900146484375,
+        "timestamp": "2026-12-28 07:18:04",
+        "rsi": {
+            "current": 68.74876945474159,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 608.4581933052827,
+            "sell_price": 707.9339808088388,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 25.376133875564506,
+            "signal": 16.415860605096,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 702.0804574502982,
+            "take_profit": 783.30275757929,
+            "stop_loss_pct": 4.723847047207789,
+            "take_profit_pct": 6.2984627296104
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 3.1492313648051975,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "BRK-B",
+        "current_price": 587.8400268554688,
+        "timestamp": "2026-12-28 07:18:05",
+        "rsi": {
+            "current": 64.18010193162337,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 552.2173257524483,
+            "sell_price": 582.7884079104912,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 3.8469444853536743,
+            "signal": 2.3355449594670596,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 575.851309456021,
+            "take_profit": 603.8249833880657,
+            "stop_loss_pct": 2.039452376793559,
+            "take_profit_pct": 2.719269835724732
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.35963491786237,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "BLK",
+        "current_price": 1142.030029296875,
+        "timestamp": "2026-12-28 07:18:06",
+        "rsi": {
+            "current": 55.107904037588504,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 1077.414643980174,
+            "sell_price": 1164.9462232790365,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -7.11948988167569,
+            "signal": -11.35940481438284,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 1104.0879724169884,
+            "take_profit": 1192.619438470057,
+            "stop_loss_pct": 3.32233443136752,
+            "take_profit_pct": 4.429779241823346
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.2148896209116744,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Max Hold Reached (Average Hold 10 days >= 10 days)"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "PLTR",
+        "current_price": 208.16000366210938,
+        "timestamp": "2026-12-28 07:18:06",
+        "rsi": {
+            "current": 68.7362199309648,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 163.98048027236854,
+            "sell_price": 199.06242528415243,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 8.634891382379294,
+            "signal": 5.4261900682425654,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 196.25116795124205,
+            "take_profit": 224.03845127659915,
+            "stop_loss_pct": 5.721000913411804,
+            "take_profit_pct": 7.62800121788241
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 3.8140006089412077,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "COIN",
+        "current_price": 101.72000122070312,
+        "timestamp": "2026-12-28 07:18:06",
+        "rsi": {
+            "current": 46.356743117082104,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 94.51167961967457,
+            "sell_price": 120.93620199140699,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -7.161192342471978,
+            "signal": -9.607173818753143,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 91.7046486368559,
+            "take_profit": 115.07380466583277,
+            "stop_loss_pct": 9.84600124228941,
+            "take_profit_pct": 13.12800165638588
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 6.564000828192943,
+            "local_threshold": 5.0,
+            "status": "Extreme"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "HOOD",
+        "current_price": 76.63999938964844,
+        "timestamp": "2026-12-28 07:18:07",
+        "rsi": {
+            "current": 55.103768812472566,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 65.2639049162232,
+            "sell_price": 80.47045550096213,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -0.8512351396594795,
+            "signal": -2.5830721976336815,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 70.61530033759308,
+            "take_profit": 84.67293145905558,
+            "stop_loss_pct": 7.8610374478540175,
+            "take_profit_pct": 10.481383263805357
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 5.2406916319026795,
+            "local_threshold": 5.0,
+            "status": "Extreme"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "PATH",
+        "current_price": 9.279999732971191,
+        "timestamp": "2026-12-28 07:18:07",
+        "rsi": {
+            "current": 32.5709305129907,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 9.690385856663179,
+            "sell_price": 11.552796384611495,
+            "status": "Oversold"
+        },
+        "macd": {
+            "current": -0.8661256783504818,
+            "signal": -0.9014235086157679,
+            "crossover": "Bullish"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 8.605694130017604,
+            "take_profit": 10.179073870242641,
+            "stop_loss_pct": 7.266224378841597,
+            "take_profit_pct": 9.68829917178879
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 4.844149585894396,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "BUY",
+        "reasons": [],
+        "performance": {
+            "invested": 100.0,
+            "current_value": 100.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "SNOW",
+        "current_price": 298.45001220703125,
+        "timestamp": "2026-12-28 07:18:07",
+        "rsi": {
+            "current": 54.65670966364824,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 263.83171659153686,
+            "sell_price": 312.07310070577046,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": 0.5942170010505947,
+            "signal": -1.9544520834036945,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 276.87969927794506,
+            "take_profit": 327.2104294458128,
+            "stop_loss_pct": 7.2274458190080795,
+            "take_profit_pct": 9.636594425344095
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 4.818297212672052,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "AVGO",
+        "current_price": 398.3800048828125,
+        "timestamp": "2026-12-28 07:18:08",
+        "rsi": {
+            "current": 66.44384462646761,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 304.2985352178971,
+            "sell_price": 383.09613620905066,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 18.056408512710163,
+            "signal": 10.916040327495493,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 372.0736647475367,
+            "take_profit": 433.45512506318016,
+            "stop_loss_pct": 6.603328433367044,
+            "take_profit_pct": 8.804437911156048
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 4.402218955578027,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "LLY",
+        "current_price": 1349.81005859375,
+        "timestamp": "2026-12-28 07:18:08",
+        "rsi": {
+            "current": 48.16057236252319,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 1318.1128918942488,
+            "sell_price": 1410.7254530337254,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -11.061941794875565,
+            "signal": -3.9417846660026616,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 1301.261127018218,
+            "take_profit": 1414.541967361126,
+            "stop_loss_pct": 3.5967232031231746,
+            "take_profit_pct": 4.795630937497566
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.397815468748783,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 300.0,
+            "current_value": 307.2081528074099,
+            "pl_pct": 2.402717602469958
+        }
+    },
+    {
+        "ticker": "JPM",
+        "current_price": 311.5,
+        "timestamp": "2026-12-28 07:18:09",
+        "rsi": {
+            "current": 48.6589194125061,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 301.99286976845724,
+            "sell_price": 325.59578214218254,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -5.5458168864198,
+            "signal": -7.1780425385103435,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 302.0204642363217,
+            "take_profit": 324.13938101823777,
+            "stop_loss_pct": 3.043189651261096,
+            "take_profit_pct": 4.057586201681467
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.0287931008407365,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Take Profit Triggered (311.50 > 309.03) [Avg Entry 296.39 + 2.0xATR]"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "V",
+        "current_price": 447.4100036621094,
+        "timestamp": "2026-12-28 07:18:09",
+        "rsi": {
+            "current": 66.6355211324042,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 407.7220272037937,
+            "sell_price": 438.049658163885,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 5.522849299284928,
+            "signal": 4.528020487564522,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 435.87218785036873,
+            "take_profit": 462.7937580777636,
+            "stop_loss_pct": 2.578801483494359,
+            "take_profit_pct": 3.438401977992483
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.7192009889962439,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "XOM",
+        "current_price": 160.16000366210938,
+        "timestamp": "2026-12-28 07:18:10",
+        "rsi": {
+            "current": 52.243559275734995,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 151.67612071930552,
+            "sell_price": 165.84506894028388,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -2.0829655345541767,
+            "signal": -3.0022952456744805,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 155.1648446178128,
+            "take_profit": 166.82021572117148,
+            "stop_loss_pct": 3.1188554758245957,
+            "take_profit_pct": 4.158473967766133
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.0792369838830687,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "MA",
+        "current_price": 685.489990234375,
+        "timestamp": "2026-12-28 07:18:10",
+        "rsi": {
+            "current": 65.23063470736562,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 629.4638933005289,
+            "sell_price": 672.8691618653367,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 6.129705880290771,
+            "signal": 5.194668842087395,
+            "crossover": "Bullish"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 667.2719487584939,
+            "take_profit": 709.7807122022165,
+            "stop_loss_pct": 2.6576670316735376,
+            "take_profit_pct": 3.543556042231378
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.7717780211156866,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "BUY",
+        "reasons": [],
+        "performance": {
+            "invested": 100.0,
+            "current_value": 99.99999999999997,
+            "pl_pct": -2.842170943040401e-14
+        }
+    },
+    {
+        "ticker": "COST",
+        "current_price": 1051.81005859375,
+        "timestamp": "2026-12-28 07:18:11",
+        "rsi": {
+            "current": 51.49230204457233,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 1011.6439830997263,
+            "sell_price": 1083.4844336072729,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -1.6626815396837173,
+            "signal": 2.2759337020051915,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 1025.500724475717,
+            "take_profit": 1086.8891707511273,
+            "stop_loss_pct": 2.501338896987539,
+            "take_profit_pct": 3.335118529316726
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.6675592646583637,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Take Profit Triggered (1051.81 > 1051.67) [Avg Entry 1016.60 + 2.0xATR]"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "PG",
+        "current_price": 176.49000549316406,
+        "timestamp": "2026-12-28 07:18:11",
+        "rsi": {
+            "current": 63.37462226533185,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 167.06254389539885,
+            "sell_price": 175.06385435398278,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 1.7284271887076557,
+            "signal": 2.041422345097969,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 172.68774341609117,
+            "take_profit": 181.5596882625946,
+            "stop_loss_pct": 2.154378128352525,
+            "take_profit_pct": 2.8725041711367
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.4362520855683514,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "JNJ",
+        "current_price": 257.760009765625,
+        "timestamp": "2026-12-28 07:18:12",
+        "rsi": {
+            "current": 43.147453249536404,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 255.98002159201297,
+            "sell_price": 271.5473718896357,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -3.9500118945117038,
+            "signal": -3.6020980127622817,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 249.94623669166842,
+            "take_profit": 268.1783738642338,
+            "stop_loss_pct": 3.0314140199876074,
+            "take_profit_pct": 4.0418853599834765
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.020942679991741,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Max Hold Reached (Average Hold 10 days >= 10 days)"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "ABBV",
+        "current_price": 292.6199951171875,
+        "timestamp": "2026-12-28 07:18:13",
+        "rsi": {
+            "current": 56.905349808552195,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 278.97352566715676,
+            "sell_price": 295.29015743518625,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": 0.2554187479291272,
+            "signal": 0.020862101602658892,
+            "crossover": "Bullish"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 283.47848880472014,
+            "take_profit": 304.8086702004773,
+            "stop_loss_pct": 3.1240197064477413,
+            "take_profit_pct": 4.165359608596988
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.0826798042984986,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "BUY",
+        "reasons": [],
+        "performance": {
+            "invested": 100.0,
+            "current_value": 100.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "WMT",
+        "current_price": 124.70999908447266,
+        "timestamp": "2026-12-28 07:18:14",
+        "rsi": {
+            "current": 52.85605691723555,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 120.29867491111989,
+            "sell_price": 127.53918166546534,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -0.6255142999024912,
+            "signal": -0.4414155746951343,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 121.15954336704789,
+            "take_profit": 129.443940041039,
+            "stop_loss_pct": 2.846969564180541,
+            "take_profit_pct": 3.795959418907388
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.8979797094536905,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Take Profit Triggered (124.71 > 124.51) [Avg Entry 119.77 + 2.0xATR]"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "KO",
+        "current_price": 94.06999969482422,
+        "timestamp": "2026-12-28 07:18:14",
+        "rsi": {
+            "current": 48.496738748696835,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 92.37577982018007,
+            "sell_price": 96.68863450300272,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -0.4391613083754038,
+            "signal": -0.2598436148351721,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 91.90194586904805,
+            "take_profit": 96.96073812919245,
+            "stop_loss_pct": 2.3047239638669383,
+            "take_profit_pct": 3.072965285155923
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.53648264257796,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Max Hold Reached (Average Hold 10 days >= 10 days)"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "CVX",
+        "current_price": 209.72999572753906,
+        "timestamp": "2026-12-28 07:18:14",
+        "rsi": {
+            "current": 53.765632789829304,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 197.55293261994825,
+            "sell_price": 215.52343847644607,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -1.9923213651454432,
+            "signal": -2.994216278013834,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 203.46261958002177,
+            "take_profit": 218.08649725756212,
+            "stop_loss_pct": 2.9883070019508637,
+            "take_profit_pct": 3.98440933593448
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.9922046679672418,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "MRK",
+        "current_price": 138.86000061035156,
+        "timestamp": "2026-12-28 07:18:15",
+        "rsi": {
+            "current": 49.12578094516603,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 134.34124437773224,
+            "sell_price": 144.82839822620497,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -1.2915319321721768,
+            "signal": -1.3670888004332133,
+            "crossover": "Bullish"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 134.0246631162853,
+            "take_profit": 145.30711726910658,
+            "stop_loss_pct": 3.4821672712176324,
+            "take_profit_pct": 4.642889694956843
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.3214448474784217,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Max Hold Reached (Average Hold 11 days >= 10 days)"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "WFC",
+        "current_price": 79.83999633789062,
+        "timestamp": "2026-12-28 07:18:15",
+        "rsi": {
+            "current": 52.54912119377063,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 75.87883933159242,
+            "sell_price": 82.31953350733212,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -0.9359851862299422,
+            "signal": -1.3916149466648466,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 77.13096834623867,
+            "take_profit": 83.45203366009324,
+            "stop_loss_pct": 3.39307128746234,
+            "take_profit_pct": 4.524095049949799
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.262047524974898,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 300.0,
+            "current_value": 313.3307306776092,
+            "pl_pct": 4.443576892536403
+        }
+    },
+    {
+        "ticker": "PEP",
+        "current_price": 141.92999267578125,
+        "timestamp": "2026-12-28 07:18:16",
+        "rsi": {
+            "current": 58.81682140296554,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 132.36514684592072,
+            "sell_price": 142.60152811778661,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": 0.36706068444217976,
+            "signal": 0.025510786641014298,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 137.6486354356908,
+            "take_profit": 147.63846899590183,
+            "stop_loss_pct": 3.016527486104076,
+            "take_profit_pct": 4.022036648138761
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.0110183240693837,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 100.0,
+            "current_value": 101.59627471456945,
+            "pl_pct": 1.5962747145694467
+        }
+    },
+    {
+        "ticker": "AMD",
+        "current_price": 481.1000061035156,
+        "timestamp": "2026-12-28 07:18:17",
+        "rsi": {
+            "current": 51.97052241341455,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 390.03143457846284,
+            "sell_price": 538.9261554297443,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": 1.4101459183769975,
+            "signal": -7.490952062805068,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 430.8413008671655,
+            "take_profit": 548.1116130853158,
+            "stop_loss_pct": 10.44662327972123,
+            "take_profit_pct": 13.928831039628301
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 6.9644155198141515,
+            "local_threshold": 5.0,
+            "status": "Extreme"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "DIS",
+        "current_price": 136.27000427246094,
+        "timestamp": "2026-12-28 07:18:17",
+        "rsi": {
+            "current": 72.10255586785982,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 119.68606333257458,
+            "sell_price": 131.49147485242227,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 3.4254340648457884,
+            "signal": 3.4115971872810045,
+            "crossover": "Bullish"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": true
+        },
+        "stops": {
+            "stop_loss": 132.18509293937208,
+            "take_profit": 141.7165527165794,
+            "stop_loss_pct": 2.9976599435055435,
+            "take_profit_pct": 3.996879924674051
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.9984399623370237,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "BUY",
+        "reasons": [],
+        "performance": {
+            "invested": 100.0,
+            "current_value": 100.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "MCS",
+        "current_price": 25.010000228881836,
+        "timestamp": "2026-12-28 07:18:17",
+        "rsi": {
+            "current": 41.60468286069719,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 24.868547525162022,
+            "sell_price": 27.442319482301787,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -0.5126350892183957,
+            "signal": -0.42035290157153377,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 23.873374785525396,
+            "take_profit": 26.525500820023755,
+            "stop_loss_pct": 4.5446838582746265,
+            "take_profit_pct": 6.059578477699498
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 3.029789238849747,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 500.0,
+            "current_value": 506.0605193630768,
+            "pl_pct": 1.2121038726153643
+        }
+    },
+    {
+        "ticker": "CSCO",
+        "current_price": 133.22999572753906,
+        "timestamp": "2026-12-28 07:18:18",
+        "rsi": {
+            "current": 76.47746286179928,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 103.26252119615829,
+            "sell_price": 123.16990821356,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 7.76177116179835,
+            "signal": 6.071686232307314,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 126.60544319377757,
+            "take_profit": 142.06273243922107,
+            "stop_loss_pct": 4.972268067402011,
+            "take_profit_pct": 6.629690756536029
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 3.3148453782680103,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "PM",
+        "current_price": 184.3699951171875,
+        "timestamp": "2026-12-28 07:18:18",
+        "rsi": {
+            "current": 50.7455806124999,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 176.94356231242972,
+            "sell_price": 191.67015833369976,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -2.3564046423419427,
+            "signal": -3.088611810026737,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 178.32225330738825,
+            "take_profit": 192.4336508635865,
+            "stop_loss_pct": 3.2802201930716763,
+            "take_profit_pct": 4.373626924095573
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.1868134620477875,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "TMUS",
+        "current_price": 172.88999938964844,
+        "timestamp": "2026-12-28 07:18:19",
+        "rsi": {
+            "current": 62.96362019547318,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 154.667309017081,
+            "sell_price": 170.31818751673347,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 1.061056532505546,
+            "signal": 0.03609836983574321,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 165.85625696437592,
+            "take_profit": 182.2683226233451,
+            "stop_loss_pct": 4.068333882875621,
+            "take_profit_pct": 5.424445177167484
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.712222588583745,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "ABT",
+        "current_price": 108.02999877929688,
+        "timestamp": "2026-12-28 07:18:19",
+        "rsi": {
+            "current": 57.73976421627908,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 100.75755569011703,
+            "sell_price": 109.03685472424704,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": 0.17230485759806413,
+            "signal": -0.18953113398356042,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 104.28795243625734,
+            "take_profit": 113.01939390334958,
+            "stop_loss_pct": 3.4638955709741874,
+            "take_profit_pct": 4.618527427965578
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.3092637139827885,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "PFE",
+        "current_price": 26.709999084472656,
+        "timestamp": "2026-12-28 07:18:20",
+        "rsi": {
+            "current": 41.91730016534673,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 26.549952978628234,
+            "sell_price": 28.974171703865157,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -0.6329855672185261,
+            "signal": -0.5385161226334334,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 25.7935436079811,
+            "take_profit": 27.931939719794734,
+            "stop_loss_pct": 3.431132564225059,
+            "take_profit_pct": 4.574843418966754
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.2874217094833753,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 500.0,
+            "current_value": 514.2845741455311,
+            "pl_pct": 2.8569148291062216
+        }
+    },
+    {
+        "ticker": "IBM",
+        "current_price": 284.5299987792969,
+        "timestamp": "2026-12-28 07:18:21",
+        "rsi": {
+            "current": 66.20215805891567,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 245.97191874059683,
+            "sell_price": 276.61097909929106,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 8.977277502661934,
+            "signal": 8.519507219933873,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 271.5113677901625,
+            "take_profit": 301.88817343147605,
+            "stop_loss_pct": 4.575486256277881,
+            "take_profit_pct": 6.100648341703855
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 3.050324170851926,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "AMGN",
+        "current_price": 476.44000244140625,
+        "timestamp": "2026-12-28 07:18:24",
+        "rsi": {
+            "current": 56.10437809875322,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 447.9732357084863,
+            "sell_price": 483.63569484939904,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": 3.8066907569521504,
+            "signal": 4.986346743770259,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 460.5536470358239,
+            "take_profit": 497.62180964884936,
+            "stop_loss_pct": 3.3343873990799335,
+            "take_profit_pct": 4.4458498654399
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.222924932719952,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "UNP",
+        "current_price": 290.1000061035156,
+        "timestamp": "2026-12-28 07:18:25",
+        "rsi": {
+            "current": 51.16132268275619,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 278.7620260246741,
+            "sell_price": 299.5537250472917,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -2.546458631400924,
+            "signal": -2.6728910607525584,
+            "crossover": "Bullish"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 281.9300664796535,
+            "take_profit": 300.9932589353318,
+            "stop_loss_pct": 2.816249380204043,
+            "take_profit_pct": 3.7549991736053903
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.8774995868026987,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Max Hold Reached (Average Hold 11 days >= 10 days)"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "SPGI",
+        "current_price": 470.1499938964844,
+        "timestamp": "2026-12-28 07:18:25",
+        "rsi": {
+            "current": 57.371644317926076,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 438.4083548944548,
+            "sell_price": 475.0577045318855,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": 2.453512502348417,
+            "signal": 1.834316238767048,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 455.43119827577425,
+            "take_profit": 489.7750547240979,
+            "stop_loss_pct": 3.1306595366990155,
+            "take_profit_pct": 4.174212715598695
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.0871063577993456,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 100.0,
+            "current_value": 100.29652361590196,
+            "pl_pct": 0.2965236159019611
+        }
+    },
+    {
+        "ticker": "SYK",
+        "current_price": 298.9800109863281,
+        "timestamp": "2026-12-28 07:18:26",
+        "rsi": {
+            "current": 46.19832233150929,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 292.5510670695821,
+            "sell_price": 317.23644136795633,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -5.219530976196552,
+            "signal": -4.5415324224703,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 287.19663595410185,
+            "take_profit": 314.6911776959631,
+            "stop_loss_pct": 3.941191584465193,
+            "take_profit_pct": 5.254922112620245
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.627461056310123,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Max Hold Reached (Average Hold 11 days >= 10 days)"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "GS",
+        "current_price": 819.1900024414062,
+        "timestamp": "2026-12-28 07:18:26",
+        "rsi": {
+            "current": 48.49743294564165,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 785.0375552709623,
+            "sell_price": 867.8435793050342,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -10.927046215820724,
+            "signal": -16.127333692109996,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 787.1057288652102,
+            "take_profit": 861.9690338763345,
+            "stop_loss_pct": 3.916585099986126,
+            "take_profit_pct": 5.222113466648182
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.6110567333240877,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "SCHW",
+        "current_price": 95.54000091552734,
+        "timestamp": "2026-12-28 07:18:26",
+        "rsi": {
+            "current": 60.05264107863098,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 88.11969306574606,
+            "sell_price": 95.52024589689454,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 0.5076441675251004,
+            "signal": -0.013572298584619192,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 92.53925704812264,
+            "take_profit": 99.54099273873362,
+            "stop_loss_pct": 3.140824616547624,
+            "take_profit_pct": 4.187766155396832
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.0938830776984196,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "TJX",
+        "current_price": 139.5800018310547,
+        "timestamp": "2026-12-28 07:18:27",
+        "rsi": {
+            "current": 52.72716602146079,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 130.90725746617255,
+            "sell_price": 144.71883120182392,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": 0.050267724410446135,
+            "signal": -0.17121337199331804,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 134.39025362672243,
+            "take_profit": 146.49966610349767,
+            "stop_loss_pct": 3.718117306384511,
+            "take_profit_pct": 4.957489741845994
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.478744870923,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Max Hold Reached (Average Hold 11 days >= 10 days)"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "COP",
+        "current_price": 136.24000549316406,
+        "timestamp": "2026-12-28 07:18:27",
+        "rsi": {
+            "current": 54.70412225260581,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 126.461244048751,
+            "sell_price": 139.91862421629293,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -1.1438220696531687,
+            "signal": -1.9141519681007606,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 131.27863060489315,
+            "take_profit": 142.8551720108586,
+            "stop_loss_pct": 3.6416431945313237,
+            "take_profit_pct": 4.855524259375097
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.427762129687551,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "PGR",
+        "current_price": 230.4600067138672,
+        "timestamp": "2026-12-28 07:18:28",
+        "rsi": {
+            "current": 54.91112130503466,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 220.28016336604222,
+            "sell_price": 234.44440697065855,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -0.6448079583355479,
+            "signal": -0.8978181373689551,
+            "crossover": "Bullish"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 223.56902127569072,
+            "take_profit": 239.6479872981025,
+            "stop_loss_pct": 2.9901003373362434,
+            "take_profit_pct": 3.986800449781662
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.9934002248908307,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Max Hold Reached (Average Hold 10 days >= 10 days)"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "ELV",
+        "current_price": 387.5299987792969,
+        "timestamp": "2026-12-28 07:18:28",
+        "rsi": {
+            "current": 51.85438985353733,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 365.0971909992038,
+            "sell_price": 404.3633924816996,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -6.155338625636546,
+            "signal": -9.08321832576034,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 370.6098269711783,
+            "take_profit": 410.0902278567884,
+            "stop_loss_pct": 4.366157939105727,
+            "take_profit_pct": 5.821543918807645
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.9107719594038195,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Max Hold Reached (Average Hold 11 days >= 10 days)"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "LMT",
+        "current_price": 624.7899780273438,
+        "timestamp": "2026-12-28 07:18:29",
+        "rsi": {
+            "current": 60.24728793389088,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 567.536521415615,
+            "sell_price": 624.0648882964712,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 6.036891925485406,
+            "signal": 5.30731584878781,
+            "crossover": "Bullish"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 604.396891875239,
+            "take_profit": 651.9807595634834,
+            "stop_loss_pct": 3.2639905999280017,
+            "take_profit_pct": 4.3519874665706695
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.1759937332853365,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "BUY",
+        "reasons": [],
+        "performance": {
+            "invested": 100.0,
+            "current_value": 99.99999999999999,
+            "pl_pct": -1.4210854715202004e-14
+        }
+    },
+    {
+        "ticker": "VRTX",
+        "current_price": 525.4099731445312,
+        "timestamp": "2026-12-28 07:18:30",
+        "rsi": {
+            "current": 48.094307486931356,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 506.09871408089725,
+            "sell_price": 556.094202884374,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -3.356704531720652,
+            "signal": -2.4392492396480496,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 503.7904096239168,
+            "take_profit": 554.2360578386839,
+            "stop_loss_pct": 4.114798847692846,
+            "take_profit_pct": 5.486398463590468
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.743199231795231,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "CB",
+        "current_price": 362.9800109863281,
+        "timestamp": "2026-12-28 07:18:30",
+        "rsi": {
+            "current": 50.280680212201915,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 352.7054000940814,
+            "sell_price": 373.88007016871956,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -2.677614841749403,
+            "signal": -2.164351112243534,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 354.25972593590694,
+            "take_profit": 374.607057720223,
+            "stop_loss_pct": 2.402414674771068,
+            "take_profit_pct": 3.2032195663614136
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.601609783180711,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [
+            "Max Hold Reached (Average Hold 11 days >= 10 days)"
+        ],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "MU",
+        "current_price": 760.1900024414062,
+        "timestamp": "2026-12-28 07:18:31",
+        "rsi": {
+            "current": 49.93462438989932,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 642.8929273359008,
+            "sell_price": 873.610830153421,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": 7.408793607275584,
+            "signal": -0.89764869470551,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 675.4435987326673,
+            "take_profit": 873.1852073863915,
+            "stop_loss_pct": 11.148055543557485,
+            "take_profit_pct": 14.864074058076646
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 7.432037029038326,
+            "local_threshold": 5.0,
+            "status": "Extreme"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "CI",
+        "current_price": 264.7099914550781,
+        "timestamp": "2026-12-28 07:18:31",
+        "rsi": {
+            "current": 47.406845229551436,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 257.14255665733583,
+            "sell_price": 279.2338656412778,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -5.4836034900053505,
+            "signal": -6.8632555856151685,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 255.1867042733125,
+            "take_profit": 277.4077076974323,
+            "stop_loss_pct": 3.597630421661567,
+            "take_profit_pct": 4.796840562215415
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.3984202811077124,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 200.0,
+            "current_value": 208.23704943844342,
+            "pl_pct": 4.1185247192217105
+        }
+    },
+    {
+        "ticker": "MDLZ",
+        "current_price": 63.88999938964844,
+        "timestamp": "2026-12-28 07:18:32",
+        "rsi": {
+            "current": 45.51417543814327,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 63.122734301563796,
+            "sell_price": 66.71999011290276,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -0.73250803021525,
+            "signal": -0.5140911529443758,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 62.06871712248958,
+            "take_profit": 66.31837574586024,
+            "stop_loss_pct": 2.8506531296883124,
+            "take_profit_pct": 3.8008708395844018
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.9004354197922058,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 100.0,
+            "current_value": 101.23593530621665,
+            "pl_pct": 1.2359353062166463
+        }
+    },
+    {
+        "ticker": "PLD",
+        "current_price": 133.0399932861328,
+        "timestamp": "2026-12-28 07:18:32",
+        "rsi": {
+            "current": 68.76918085975879,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 122.61424062550988,
+            "sell_price": 130.3385852558829,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 1.1594028473888187,
+            "signal": 0.37610250348490365,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 129.55243583367516,
+            "take_profit": 137.69006988940967,
+            "stop_loss_pct": 2.6214353791771954,
+            "take_profit_pct": 3.495247172236253
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.747623586118124,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "ADI",
+        "current_price": 359.32000732421875,
+        "timestamp": "2026-12-28 07:18:33",
+        "rsi": {
+            "current": 50.62411251864145,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 317.72627830485106,
+            "sell_price": 394.37690282969055,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -2.93239391241724,
+            "signal": -7.266165764696591,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 334.0718431723328,
+            "take_profit": 392.9842261934,
+            "stop_loss_pct": 7.026651351786323,
+            "take_profit_pct": 9.36886846904843
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 4.684434234524211,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "AMT",
+        "current_price": 204.2899932861328,
+        "timestamp": "2026-12-28 07:18:33",
+        "rsi": {
+            "current": 73.62573761685982,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 181.84048758786383,
+            "sell_price": 196.76862900650752,
+            "status": "Overbought"
+        },
+        "macd": {
+            "current": 4.428023902886309,
+            "signal": 3.0260709787716533,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 198.54813721822816,
+            "take_profit": 211.94580137667236,
+            "stop_loss_pct": 2.8106399023972193,
+            "take_profit_pct": 3.7475198698629684
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 1.8737599349314829,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "SELL",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "GILD",
+        "current_price": 163.3300018310547,
+        "timestamp": "2026-12-28 07:18:33",
+        "rsi": {
+            "current": 49.36005556736541,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 156.76095378089067,
+            "sell_price": 171.57028108315816,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -2.054455925852153,
+            "signal": -1.5021953809333377,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 157.32794980338136,
+            "take_profit": 171.33273786795246,
+            "stop_loss_pct": 3.6748006859644398,
+            "take_profit_pct": 4.899734247952586
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.4498671239762912,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 500.0,
+            "current_value": 522.4613604579029,
+            "pl_pct": 4.492272091580571
+        }
+    },
+    {
+        "ticker": "KLAC",
+        "current_price": 138.60000610351562,
+        "timestamp": "2026-12-28 07:18:34",
+        "rsi": {
+            "current": 45.97042966489905,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 126.75120793285629,
+            "sell_price": 165.45781692413857,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -2.068322903905539,
+            "signal": -2.532417148246274,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 125.45614887694644,
+            "take_profit": 156.12514907227452,
+            "stop_loss_pct": 9.483302054656825,
+            "take_profit_pct": 12.644402739542427
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 6.322201369771217,
+            "local_threshold": 5.0,
+            "status": "Extreme"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "LRCX",
+        "current_price": 179.0500030517578,
+        "timestamp": "2026-12-28 07:18:34",
+        "rsi": {
+            "current": 41.6638366204814,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 174.453263853522,
+            "sell_price": 228.5929603708128,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": -9.100468220049663,
+            "signal": -10.540410428578388,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 160.15747033155847,
+            "take_profit": 204.24004667869028,
+            "stop_loss_pct": 10.551540015745262,
+            "take_profit_pct": 14.068720020993691
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 7.034360010496845,
+            "local_threshold": 5.0,
+            "status": "Extreme"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    },
+    {
+        "ticker": "MO",
+        "current_price": 77.41999816894531,
+        "timestamp": "2026-12-28 07:18:35",
+        "rsi": {
+            "current": 54.928546457764455,
+            "lower": 40.0,
+            "upper": 60.0,
+            "buy_price": 73.15269092023105,
+            "sell_price": 78.96988248197005,
+            "status": "Neutral"
+        },
+        "macd": {
+            "current": 0.128271360843641,
+            "signal": 0.1532483250246508,
+            "crossover": "None"
+        },
+        "trend": {
+            "enabled": false,
+            "sma_window": 50,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "mtf_trend": {
+            "enabled": false,
+            "period": 1,
+            "sma_window": 20,
+            "sma_price": null,
+            "status": "UP"
+        },
+        "adx": {
+            "enabled": false,
+            "current": 0.0,
+            "threshold": 25.0,
+            "status": "Strong"
+        },
+        "divergence": {
+            "enabled": true,
+            "bullish": false,
+            "bearish": false
+        },
+        "stops": {
+            "stop_loss": 74.99732565473857,
+            "take_profit": 80.65022818788763,
+            "stop_loss_pct": 3.129259327699803,
+            "take_profit_pct": 4.172345770266411
+        },
+        "volatility": {
+            "vix_enabled": true,
+            "vix_value": 14.819999694824219,
+            "vix_threshold": 30.0,
+            "local_enabled": true,
+            "local_method": "atr_pct",
+            "local_value": 2.0861728851332026,
+            "local_threshold": 5.0,
+            "status": "Calm"
+        },
+        "action": "HOLD",
+        "reasons": [],
+        "performance": {
+            "invested": 0.0,
+            "current_value": 0.0,
+            "pl_pct": 0.0
+        }
+    }
+]
